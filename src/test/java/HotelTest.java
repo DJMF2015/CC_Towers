@@ -95,9 +95,9 @@ public class HotelTest {
         assertEquals(1, hotel.noOfBookings());
     }
 
-//    @Test
-//    public void returnEmptyRoom(){
-//        hotel.checkInBedroom(guest, bedroom);
-//        assertEquals(1, hotel.returnEmptyBedRooms().size());
-//    }
+    @Test
+    public void returnEmptyRoom(){
+        hotel.checkInBedroom(guest, bedroom);
+        assertEquals(0, hotel.returnEmptyBedRooms().size());
+    }
 }

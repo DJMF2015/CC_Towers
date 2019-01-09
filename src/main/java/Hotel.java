@@ -90,7 +90,7 @@ public class Hotel {
     public ArrayList returnEmptyBedRooms(){
         ArrayList<Bedroom> emptyRooms = new ArrayList <>();
         for (Bedroom bedroom : this.bedrooms){
-            if (bedroom.nofOfGuests() == 0){
+            if (bedrooms.isEmpty() ){
                 emptyRooms.add(bedroom);
             }
         }
